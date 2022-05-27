@@ -23,6 +23,7 @@ Aquí debes elegir una de las opciones por ejemplo si seleccionas la primera opc
 ![](https://github.com/aigora/twE105_2122-the_dream_team/blob/master/Images/3.PNG)
 
 Aquí en esta imagen ya hemos seleccionado la siguiente opción de **iniciar sesión** que es lo que debes hacer si ya te has registrado en el juego, te pedirá que introduzcas tu usuario y contraseña y si lo haces de forma correcta te dejara continuar.(El juego almacena la información de cada usuario en ficheros)
+Si no te has registrado debes hacerlo pulsando la opción numero 2.
 Lo siguiente que te pedirá ser el nivel en el que deseas jugar y a partir de ahí que comience el juego.
 
 ### Funciones
