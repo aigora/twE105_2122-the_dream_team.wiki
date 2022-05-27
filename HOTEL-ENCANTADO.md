@@ -17,7 +17,11 @@ En la primera ventana que aparece es la siguiente:
 
 ![](https://github.com/aigora/twE105_2122-the_dream_team/blob/master/Images/inicio.PNG)
 
-Aquí debes elegir una de las opciones por ejemplo
+Aquí debes elegir una de las opciones por ejemplo si seleccionas la primera opción **jugar** que seria la función principal aparecerá lo siguiente:
+
+![](https://github.com/aigora/twE105_2122-the_dream_team/blob/master/Images/3.PNG)
+Aui en esta imagen ya hemos selccionando la siguiente opccion de iniciar sesion que es lo que debes hacer si ya te has registrado en el juego
+
 ### Funciones
 Las funciones implementadas son las siguientes:
 - `int FicheroUsuarios(struct usuario info[], int *nUsuarios)`
