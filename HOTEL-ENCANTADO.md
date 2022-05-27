@@ -24,8 +24,12 @@ Aquí debes elegir una de las opciones por ejemplo si seleccionas la primera opc
 
 Aquí en esta imagen ya hemos seleccionado la siguiente opción de **iniciar sesión** que es lo que debes hacer si ya te has registrado en el juego, te pedirá que introduzcas tu usuario y contraseña y si lo haces de forma correcta te dejara continuar.(El juego almacena la información de cada usuario en ficheros)
 
-Si no te has registrado debes hacerlo pulsando la opción número 2.
+Si no te has registrado debes hacerlo pulsando la opción número 2 que te pedirá un usuario y una clave que comparará con el fichero almacenado para que no sea igual a ningún otro usuario registrado.
+
 Lo siguiente que te pedirá ser el nivel en el que deseas jugar y a partir de ahí que comience el juego.
+
+El juego esta basado en una serie de acertijos que debes responder hasta agotar sus vidas. Existen acertijos de tipo numérico y de tipo **char**, es decir se debe responder con una letra
+
 
 ### Funciones
 Las funciones implementadas son las siguientes:
