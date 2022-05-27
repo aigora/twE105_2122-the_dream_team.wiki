@@ -9,6 +9,7 @@ El juego cuenta con tres niveles de dificultad:
 - Fácil
 - Medio
 - Difícil
+
 El jugador decidirá por que nivel optar y comenzar a jugar.
 Este jugador cuenta con una serie de vidas que podrá ir usando a lo largo del juego y si logra llegar vivo al final habrá finalizado el juego victoriosamente
 ### Comparación objetivos y resultados
