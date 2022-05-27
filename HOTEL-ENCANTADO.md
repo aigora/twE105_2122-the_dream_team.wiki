@@ -11,8 +11,10 @@ El juego cuenta con tres niveles de dificultad:
 - Difícil
 
 El jugador decidirá por que nivel optar y comenzar a jugar.
-Este jugador cuenta con una serie de vidas que podrá ir usando a lo largo del juego y si logra llegar vivo al final habrá finalizado el juego victoriosamente
+Este jugador cuenta con una serie de vidas que podrá ir usando a lo largo del juego y si logra llegar vivo al final habrá finalizado el juego victoriosamente.
+
 ### Comparación objetivos y resultados
+
 ### Guía uso
 En la primera ventana que aparece es la siguiente:
 
@@ -28,7 +30,7 @@ Si no te has registrado debes hacerlo pulsando la opción número 2 que te pedir
 
 Lo siguiente que te pedirá ser el nivel en el que deseas jugar y a partir de ahí que comience el juego.
 
-El juego esta basado en una serie de acertijos que debes responder hasta agotar sus vidas. Existen acertijos de tipo numérico y de tipo **char**, es decir se debe responder con una letra
+El juego esta basado en una serie de acertijos que debes responder hasta agotar sus vidas. Existen acertijos de tipo numérico y de tipo **char**, es decir se debe responder con una letra.
 
 
 ### Funciones
