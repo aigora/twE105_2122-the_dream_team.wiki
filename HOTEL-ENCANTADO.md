@@ -48,3 +48,6 @@ Para el sistema de vidas se realiza mediante este contador que ha sido devuelto 
 
 ### Ficheros
 Hay dos ficheros, el primero es de almacenamiento de los usuarios y contraseñas y el segundo es en el que vienen redactadas las intrucciones del juego para cada nivel.
+
+![](https://github.com/aigora/twE105_2122-the_dream_team/blob/master/Images/Fichero%20Contrase%C3%B1as.png)
+![](https://github.com/aigora/twE105_2122-the_dream_team/blob/master/Images/Fichero%20intrucciones.png)
