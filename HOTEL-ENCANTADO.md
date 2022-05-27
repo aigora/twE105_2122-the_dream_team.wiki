@@ -40,8 +40,11 @@ Las funciones implementadas son las siguientes:
 - `void CrearUsuarios(int *nUsuarios,struct usuario info[])`
 - `int preguntamatematicas(float solucion)`
 - `int preguntatest(char solucion)`
-
+La primera lo que realiza es abrir el fichero en el que están almacenados los datos de los usuarios (usuario y contraseña) y lee el número de usuarios que hay en el fichero.
+La segunda lo que hace es relee el fichero buscando que el usuario y la contraseña coincidan con los que hay en el fichero.
+La tercera lo que hace es primero pedir el nombre con el que quieres registrarte y mirar si coincide con alguno que haya en el fichero. Sino coincide lo que hace es añadirlo al fichero con la contraseña.
 Estas dos últimas funciones funcionan de forma similar se basan en devolver un contador que evalúa si la respuesta que se ha introducido coincide con la opción marcada como correcta y va sumando hasta tres o dos en cada pregunta como máximo. La solución correcta se pone en el **main** y la función simplemente se encarga de compararlo.
 Para el sistema de vidas se realiza mediante este contador que ha sido devuelto que será comparado con el máximo y llevará a una decisión u otra.
-### Ficheros
 
+### Ficheros
+Hay dos ficheros, el primero es de almacenamiento de los usuarios y contraseñas y el segundo es en el que vienen redactadas las intrucciones del juego para cada nivel.
