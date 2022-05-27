@@ -13,7 +13,11 @@ El jugador decidirá por que nivel optar y comenzar a jugar.
 Este jugador cuenta con una serie de vidas que podrá ir usando a lo largo del juego y si logra llegar vivo al final habrá finalizado el juego victoriosamente
 ### Comparación objetivos y resultados
 ### Guía uso
-La primera 
+En la primera ventana que aparece es la siguiente:
+
+![](https://github.com/aigora/twE105_2122-the_dream_team/blob/master/Images/inicio.PNG)
+
+Aquí debes elegir una de las opciones por ejemplo
 ### Funciones
 Las funciones implementadas son las siguientes:
 - `int FicheroUsuarios(struct usuario info[], int *nUsuarios)`
